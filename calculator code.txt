@@ -1,0 +1,15 @@
+print("--- Instant Python Calculator ---")
+print("Type your math (e.g., 5 * 5 + 10) or 'quit' to stop.")
+
+while True:
+    user_input = input("\nCalculate: ").strip()
+    
+    if user_input.lower() == 'quit':
+        break
+        
+    try:
+        # eval() takes a string like "5 + 5" and turns it into actual math
+        result = eval(user_input)
+        print(f"Result: {result}")
+    except Exception as e:
+        print(f"Error: {e}. Make sure you only use numbers and + - * /")
